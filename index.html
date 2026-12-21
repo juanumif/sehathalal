@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home — SehatHalal.id</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="sh-body">
+
+  <nav class="navbar navbar-expand-lg sh-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-success d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/logo.png" alt="Logo SehatHalal.id" class="navbar-logo" onerror="this.style.display='none'" />
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 fw-medium">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="katalog.html">Katalog</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="konsultasi.html">Konsultasi &amp; UMKM</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <button type="button" id="themeToggleBtn" class="btn btn-outline-secondary btn-sm" title="Ikuti Perangkat / Terang / Gelap">
+            <i id="themeToggleIcon" class="bi bi-circle-half"></i>
+          </button>
+
+          <!-- Tombol Login bergaya Google (sebelum login) -->
+          <button type="button" id="navGoogleLoginBtn" class="btn btn-light border btn-sm d-inline-flex align-items-center gap-2 rounded-pill px-3 fw-semibold">
+            <span class="google-g-badge" aria-hidden="true">G</span>
+            <span>Login Google</span>
+          </button>
+
+          <!-- Profil Inisial Akun di Navbar (setelah login) -->
+          <div class="dropdown d-none" id="navAccountDropdown">
+            <button type="button" class="btn btn-outline-success btn-sm d-inline-flex align-items-center gap-2 rounded-pill pe-2 ps-1" data-bs-toggle="dropdown" aria-expanded="false">
+              <span id="navAccountInitials" class="nav-avatar-initials">JI</span>
+              <span id="navAccountName" class="fw-semibold text-truncate" style="max-width: 110px;">Akun</span>
+              <i class="bi bi-chevron-down small"></i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end shadow-sm rounded-3">
+              <li class="px-3 py-2 border-bottom small">
+                <div class="fw-bold" id="navDropdownName">Nama Akun</div>
+                <div class="sh-muted text-truncate" id="navDropdownEmail" style="max-width: 210px;">email@gmail.com</div>
+              </li>
+              <li><a class="dropdown-item small" href="katalog.html"><i class="bi bi-bag-heart me-2 text-success"></i>Buka Katalog</a></li>
+              <li><button type="button" class="dropdown-item small" id="navSwitchAccountBtn"><i class="bi bi-arrow-repeat me-2"></i>Ganti Akun Google</button></li>
+              <li><hr class="dropdown-divider" /></li>
+              <li><button type="button" class="dropdown-item small text-danger" id="navLogoutBtn"><i class="bi bi-box-arrow-right me-2"></i>Keluar</button></li>
+            </ul>
+          </div>
+
+          <a href="katalog.html" class="btn btn-success btn-sm">
+            <i class="bi bi-bag-heart me-1"></i> Katalog
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="home-hero-dark">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <div class="mb-3 d-flex align-items-center gap-3">
+            <span class="text-uppercase small fw-semibold text-light opacity-75" style="letter-spacing: 0.14em;">
+              SEHATHALAL.ID
+            </span>
+            <span class="accent-line"></span>
+          </div>
+          <h1 class="display-4 fw-bold text-white mb-4 lh-sm">
+            Jujur, Amanah,<br />Bermanfaat.
+          </h1>
+          <p class="text-light opacity-75 mb-4 lh-lg" style="max-width: 520px;">
+            <strong>SehatHalal.id</strong> membantu Anda mendapatkan produk kesehatan kimia &amp; herbal lokal terkurasi BPOM dan Halal dengan transaksi syariah yang aman, transparan, dan bebas riba.
+          </p>
+          <a
+            href="https://wa.me/6285142273179"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-gradient-brand hero-cta-wa"
+          >
+            <i class="bi bi-whatsapp me-2"></i>Hubungi Kami
+          </a>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="hero-visual-frame text-center">
+            <img src="assets/logo.png" alt="SehatHalal.id" class="img-fluid mb-3 bg-white p-3 rounded-3" style="max-height: 95px;" onerror="this.style.display='none'" />
+            <div class="small text-light opacity-75 mt-2">
+              <i class="bi bi-shield-check text-success me-1"></i> Terkurasi Ahli Farmasi • 100% BPOM &amp; Halal
+            </div>
+            <div class="d-flex justify-content-center gap-2 mt-3 flex-wrap">
+              <span class="badge bg-dark border border-secondary text-light fw-normal px-3 py-2">QRIS Syariah</span>
+              <span class="badge bg-dark border border-secondary text-light fw-normal px-3 py-2">Bebas Gharar</span>
+              <span class="badge bg-dark border border-secondary text-light fw-normal px-3 py-2">Garansi Retur</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="prioritize-quality" class="home-services-dark">
+    <div class="container">
+      <div class="row align-items-end g-4 mb-5">
+        <div class="col-lg-6">
+          <div class="mb-2 d-flex align-items-center gap-3">
+            <span class="text-uppercase small fw-semibold sh-muted" style="letter-spacing: 0.14em;">
+              Product &amp; Services
+            </span>
+            <span class="accent-line"></span>
+          </div>
+          <h2 class="display-6 fw-bold mb-0">Prioritize Quality</h2>
+        </div>
+        <div class="col-lg-6">
+          <p class="small sh-muted lh-lg mb-0">
+            Untuk menghadirkan produk kimia & herbal yang aman, kami mengutamakan kurasi izin edar BPOM, sertifikasi Halal, kejujuran manfaat (<em>Shidiq</em>), serta dukungan digital bagi UMKM lokal.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card-dark">
+            <i class="bi bi-capsule service-icon-blue"></i>
+            <h5 class="fw-bold mb-2">Kurasi Farmasi</h5>
+            <p class="small sh-muted mb-4 flex-grow-1">
+              Verifikasi BPOM, sertifikat Halal, dan masa kedaluwarsa.
+            </p>
+            <div>
+              <a href="kurasi-farmasi.html" class="btn btn-gradient-brand btn-sm px-4 py-2">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card-dark">
+            <i class="bi bi-shield-lock service-icon-blue"></i>
+            <h5 class="fw-bold mb-2">Transaksi Syariah</h5>
+            <p class="small sh-muted mb-4 flex-grow-1">
+              QRIS &amp; VA Bank Syariah bebas riba, gharar, dan tadlis.
+            </p>
+            <div>
+              <a href="transaksi-syariah.html" class="btn btn-gradient-brand btn-sm px-4 py-2">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card-dark">
+            <i class="bi bi-chat-dots service-icon-blue"></i>
+            <h5 class="fw-bold mb-2">Konsultasi Gratis</h5>
+            <p class="small sh-muted mb-4 flex-grow-1">
+              Panduan memilih produk herbal sesuai kebutuhan Anda.
+            </p>
+            <div>
+              <a href="konsultasi.html" class="btn btn-gradient-brand btn-sm px-4 py-2">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="service-card-dark">
+            <i class="bi bi-shop service-icon-blue"></i>
+            <h5 class="fw-bold mb-2">UMKM Go-Digital</h5>
+            <p class="small sh-muted mb-4 flex-grow-1">
+              Wadah pemasaran kimia & herbal lokal &amp; jasa landing page UMKM.
+            </p>
+            <div>
+              <a href="umkm-go-digital.html" class="btn btn-gradient-brand btn-sm px-4 py-2">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="our-valued-partners" class="home-partners-light">
+    <div class="container">
+      <div class="text-center mb-4">
+        <div class="mb-2 d-flex align-items-center justify-content-center gap-3">
+          <span class="accent-line"></span>
+          <span class="text-uppercase small fw-semibold sh-muted" style="letter-spacing: 0.12em;">
+            Recent Partners
+          </span>
+          <span class="accent-line"></span>
+        </div>
+        <h2 class="display-6 fw-bold mb-2">Our Valued Partners</h2>
+        <p class="small sh-muted mb-3">
+          Standar rujukan kepatuhan, kanal pembayaran syariah, serta mitra UMKM herbal binaan (simulasi ekosistem MKU-4105).
+        </p>
+
+        <div class="d-inline-flex flex-wrap justify-content-center gap-2" role="group" aria-label="Filter partner">
+          <button type="button" class="btn btn-sm btn-success partner-filter-btn active" data-partner-filter="all">Semua</button>
+          <button type="button" class="btn btn-sm btn-outline-secondary partner-filter-btn" data-partner-filter="compliance">BPOM &amp; Halal</button>
+          <button type="button" class="btn btn-sm btn-outline-secondary partner-filter-btn" data-partner-filter="payment">Syariah &amp; QRIS</button>
+          <button type="button" class="btn btn-sm btn-outline-secondary partner-filter-btn" data-partner-filter="umkm">UMKM Lokal</button>
+        </div>
+      </div>
+
+      <div class="row g-3 justify-content-center">
+        <div class="col-6 col-md-4 col-lg-2" data-partner-category="compliance">
+          <div class="partner-logo-box" title="BPOM RI — Rujukan izin edar & kurasi">
+            <img
+              src="assets/bpom.png"
+              alt="BPOM RI"
+              onerror="this.src='https://placehold.co/320x120/ffffff/198754?text=BPOM+RI'"
+            />
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2" data-partner-category="payment">
+          <div class="partner-logo-box" title="QRIS — Kanal pembayaran terstandar">
+            <img
+              src="assets/qris.png"
+              alt="QRIS"
+              onerror="this.src='https://placehold.co/320x120/ffffff/198754?text=QRIS'"
+            />
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2" data-partner-category="compliance">
+          <div class="partner-logo-box" title="Halal MUI — Standar kehalalan & prinsip Shidiq">
+            <img
+              src="assets/halal-mui.png"
+              alt="Halal MUI"
+              onerror="this.src='https://placehold.co/320x120/ffffff/198754?text=Halal+MUI'"
+            />
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2" data-partner-category="payment">
+          <div class="partner-logo-box" title="BSI — Ekosistem perbankan & VA syariah">
+            <img
+              src="assets/bsi.png"
+              alt="BSI"
+              onerror="this.src='https://placehold.co/320x120/ffffff/198754?text=BSI'"
+            />
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2" data-partner-category="umkm">
+          <div class="partner-logo-box" title="Madu Barokah — Mitra UMKM herbal lokal">
+            <img
+              src="assets/farmasi.png"
+              alt="Madu Barokah"
+              onerror="this.src='https://placehold.co/320x120/ffffff/198754?text=Madu+Barokah'"
+            />
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2" data-partner-category="umkm">
+          <div class="partner-logo-box" title="Alami Care — Mitra konsinyasi & perawatan alami">
+            <img
+              src="assets/herbal.png"
+              alt="Alami Care"
+              onerror="this.src='https://placehold.co/320x120/ffffff/198754?text=Alami+Care'"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer pt-5 pb-4">
+    <div class="container">
+      <div class="row justify-content-between gy-4 pb-5">
+        <div class="col-lg-5">
+          <a href="index.html" class="text-decoration-none d-inline-block mb-3">
+            <span class="footer-logo-badge">
+              <img src="assets/logo.png" alt="Logo SehatHalal.id" onerror="this.style.display='none'" />
+            </span>
+          </a>
+          <p class="small text-light opacity-75 mb-1">Jujur, amanah, bermanfaat.</p>
+          <p class="small text-light opacity-75 mb-4">Hubungi atau ikuti kanal resmi kami:</p>
+          <div class="small fw-bold text-uppercase text-white mb-2" style="letter-spacing: 0.14em;">Follow Us</div>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://wa.me/6285142273179" class="footer-social-btn" aria-label="Konsultasi & Kontak"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-5 d-flex flex-column justify-content-end">
+          <p class="small text-light opacity-75 mb-3 lh-lg">
+            Soekarno Hatta Frontage Blvd 752 40298 Cipadung Kidul West Java<br />
+            Kelompok 3 — Islamic Technopreneurship
+          </p>
+          <div class="small text-light opacity-75">
+            <div class="mb-1">+62 812-0000-0003</div>
+            <div>halo@sehathalal.id</div>
+          </div>
+        </div>
+      </div>
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 pt-3 border-top border-secondary border-opacity-25">
+        <div class="small text-light opacity-75">Copyright &copy; 2026 SehatHalal.id — Kelompok 3 - Copyright is Protected By JNIP</div>
+        <div class="footer-bottom-nav d-flex flex-wrap gap-3 gap-md-4">
+          <a href="index.html" class="active">Home</a>
+          <a href="katalog.html">Katalog</a>
+          <a href="about.html">About</a>
+          <a href="konsultasi.html">Konsultasi</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="googleLoginModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" style="max-width: 400px;">
+      <div class="modal-content rounded-4 border shadow">
+        <div class="modal-header border-0 pb-0">
+          <div class="d-flex align-items-center gap-2">
+            <span class="google-g-badge">G</span>
+            <span class="small fw-semibold sh-muted">Login dengan Google</span>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <form id="googleModalForm">
+          <div class="modal-body pt-2">
+            <h5 class="fw-bold mb-1">Masuk ke SehatHalal.id</h5>
+            <p class="small sh-muted mb-3">Gunakan akun Google Anda agar inisial profil tampil di navbar dan siap belanja di katalog.</p>
+
+            <div class="mb-2">
+              <label for="googleFullNameInput" class="form-label small fw-semibold">Nama Lengkap</label>
+              <input type="text" id="googleFullNameInput" class="form-control form-control-sm" placeholder="Contoh: Juan Ikbal Pratama" required />
+            </div>
+            <div class="mb-3">
+              <label for="googleEmailInput" class="form-label small fw-semibold">Email Google</label>
+              <input type="email" id="googleEmailInput" class="form-control form-control-sm" placeholder="nama@gmail.com" required />
+            </div>
+
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-success btn-sm fw-semibold">
+                <i class="bi bi-check2-circle me-1"></i> Lanjutkan sebagai Akun Ini
+              </button>
+              <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal">
+                Lewati dulu
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
